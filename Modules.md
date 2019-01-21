@@ -8,3 +8,6 @@ The ‘Third-Party Services’ module will analyze and evaluate the online prese
 
 ## Social Media
 The ‘Social Media’ module will analyze and evaluate the social media accounts owned by the business such as Twitter, Facebook and Instagram. The utility will evaluate these accounts by checking analytics and public response. The utility will determine how active an account is by looking at aspects such as number and frequency of posts as well as public response through things like likes, favorites and retweets.
+
+## Reporting
+TBA
