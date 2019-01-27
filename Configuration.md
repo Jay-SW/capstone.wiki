@@ -1,5 +1,5 @@
 ## Emailing
-The following block should be configured in the project settings.py file:
+The following block should be configured in the project **settings.py** file:
 ```
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 
