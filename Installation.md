@@ -13,7 +13,7 @@ The Internet Readiness Utility was developed on **Python Version 3.7.0**
 
 2c. (Recommended) Activate your newly created virtual environment using the activate.bat file in the Scripts folder
 ```
-> source source {YOUR ENVIRONMENT NAME}/scripts/activate
+> source {YOUR ENVIRONMENT NAME}/scripts/activate
 ```
 
 2d. To deactivate the virtual environment later:
