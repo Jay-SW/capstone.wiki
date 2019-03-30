@@ -25,3 +25,6 @@ The Internet Readiness Utility was developed on **Python Version 3.7.0**
 ```
 > pip install -r requirements.txt
 ```
+
+4. Configure the **settings.py** file of the project.
+See the [Configuration Section](https://github.com/Jay-SW/capstone/wiki/Configuration)
