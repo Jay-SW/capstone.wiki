@@ -13,4 +13,6 @@ In today's society where everyone is connected digitally, a strong internet pres
 
 A business owner who may have little to no technical experience may now know what steps to take in launching their business online or what improvements they need to make. The Internet Readiness Utility fills in these potential gaps of technical knowledge by providing a simple, streamlined workflow to evaluating their business and identifying next steps to improve their online presence.
 
+## Benefits for Service Providers
+Another one of our project's aims is to help connect business owners with companies that provide technology services and support such as development, integration and maintenance. Service Providers can register their company with the Internet Readiness Utility in order to allow business owners that utilize the website be able to more easily discover them.
 
