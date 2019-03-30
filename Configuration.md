@@ -48,7 +48,7 @@ TWITTER_ACCESS_SECRET = ''
 
 ## NMAP
 ```
-# Enable/Disable NMap Port Scanning from the website
+# Enable/Disable NMap Port Scanning on the website
 NMAP_ENABLED = True/False
 
 # The NMap command to be executed - Can be configured by adding/removing command-line parameters
