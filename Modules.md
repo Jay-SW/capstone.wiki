@@ -13,3 +13,6 @@ The ‘Social Media’ module will analyze and evaluate the social media account
 Each module will be graded based on completeness and effectiveness. These grades will also be combined into a single overall grade. The Report page will display these grades as well as feedback, recommendations for improvement and educational resources to further inform the User on how to make these improvements. Alternatively, service providers will be displayed who the User can connect to in order to make the improvements for them.
 
 Every scan is stored so that the User can view their previous scans. This allows them to keep track to the improvements made upon their online competency over time.
+
+## Progress Tracking
+Various analytics are available for the use of Progress Tracking. Graphs can be viewed that displays the progress of Scan grades over time as well as grade distribution. The lowest and highest grade Scan Report will also be highlighted as well as the most recently generated Scan Report. Comparison lists are also displayed that show the full history of Issues that have been discovered across all Scans as well the Issues discovered from the most recent Scan in order to extrapolate the Issues that have been resolved.
