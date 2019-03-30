@@ -1,5 +1,8 @@
 The following settings will need to be updated in the **settings.py** file of the project.
+
 **NOTE:** Private login information and other sensitive details should be stored in an environment variable: os.environ.get('{VARIABLE NAME}')
+
+***
 
 ## Emailing
 ```
